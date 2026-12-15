@@ -61,4 +61,4 @@ Conclusion
 Pre-algebra provides the foundation for understanding more advanced mathematical concepts. Students should regularly practice integers, variables, algebraic expressions, equations, ratios, and percentages to develop strong mathematical skills.
 
 Consistent practice, concept review, and attention to problem-solving methods can help students improve their understanding and become more confident learners. Through its focus on personalized learning and structured academic resources, KairaQuest(https://kairaquest.com/) aims to support students as they build essential mathematical foundations and continue progressing in their education. 
-<a href:"https://kairaquest.com/learning-resources"> aaaa </a>
+[aaa](https://kairaquest.com/learning-resources)
