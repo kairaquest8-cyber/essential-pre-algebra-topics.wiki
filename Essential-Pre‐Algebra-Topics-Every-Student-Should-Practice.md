@@ -52,7 +52,7 @@ Regular practice allows students to become more familiar with mathematical patte
 
 How KairaQuest Supports Structured Mathematical Learning
 
-[KairaQuest](https://kairaquest.com/)focuses on personalized learning experiences and educational resources that support students in developing their academic skills. Its Learning Resources initiative is designed to support mathematical understanding through elementary math and pre-algebra topics.
+[KairaQuest](https://kairaquest.com/) focuses on personalized learning experiences and educational resources that support students in developing their academic skills. Its Learning Resources initiative is designed to support mathematical understanding through elementary math and pre-algebra topics.
 
 By emphasizing structured practice and clear explanations, KairaQuest aims to help students strengthen foundational concepts and build confidence in their learning journey. Practicing essential topics at a suitable pace can help students understand mathematics more effectively and prepare for future academic challenges.
 
@@ -60,4 +60,4 @@ Conclusion
 
 Pre-algebra provides the foundation for understanding more advanced mathematical concepts. Students should regularly practice integers, variables, algebraic expressions, equations, ratios, and percentages to develop strong mathematical skills.
 
-Consistent practice, concept review, and attention to problem-solving methods can help students improve their understanding and become more confident learners. Through its focus on personalized learning and structured academic resources, [KairaQuest](https://kairaquest.com/)aims to support students as they build essential mathematical foundations and continue progressing in their education. 
+Consistent practice, concept review, and attention to problem-solving methods can help students improve their understanding and become more confident learners. Through its focus on personalized learning and structured academic resources, [KairaQuest](https://kairaquest.com/) aims to support students as they build essential mathematical foundations and continue progressing in their education. 
